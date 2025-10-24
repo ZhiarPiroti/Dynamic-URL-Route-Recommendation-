@@ -1,0 +1,16 @@
+New URL,Recommended URL,Similarity,IsRelevant
+/blog/tech/ai-research,/blog/tech/deep-learning,0.87,True
+/blog/tech/ai-research,/blog/tech/ml,0.87,True
+/blog/tech/ai-research,/blog/tech/ai,0.87,True
+/blog/tech/programming/python-tips,/blog/tech/programming/javascript,0.87,True
+/blog/tech/programming/python-tips,/blog/tech/programming/python,0.87,True
+/blog/tech/programming/python-tips,/blog/tech/deep-learning,0.58,False
+/blog/health/workout,/blog/health/nutrition,0.87,True
+/blog/health/workout,/blog/health/fitness,0.87,True
+/blog/health/workout,/blog/tech/deep-learning,0.58,False
+/products/electronics/tablet,/products/electronics/laptop,0.87,True
+/products/electronics/tablet,/products/electronics/phone,0.87,True
+/products/electronics/tablet,/products/fashion/shoes,0.58,False
+/products/fashion/shirt,/products/fashion/shoes,0.87,True
+/products/fashion/shirt,/products/electronics/laptop,0.58,False
+/products/fashion/shirt,/products/electronics/phone,0.58,False
